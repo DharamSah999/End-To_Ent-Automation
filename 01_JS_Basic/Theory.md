@@ -1,3 +1,5 @@
+# Day - 1
+
 1. What is JavaScript?
 -> JavaScript ek programming language hai jo websites aur applications ko interactive banane ke liye use hoti hai.
 
@@ -36,3 +38,13 @@ Array	        [10, 20, 30]
 # QA Knowladge
 
 QA testing mein comparison operators bahut important hain, kyunki hum expected aur actual results compare karte hain.
+
+# Day 02
+
+What is a condition?
+
+A condition allows a program to make decisions based on whether something is true or false.
+
+Example from real life:
+- If username is correct → Login successful.
+- Otherwise → Show error message.
