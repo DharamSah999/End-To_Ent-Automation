@@ -83,3 +83,50 @@ if (actualUsername === expectedUsername && actualPassword === expectedPassword) 
 }
 
 console.log(10 > 5);
+
+// ------------------- Exercises --------------------------
+
+// Check whether a number is positive or negative.
+const number = -5;
+
+if (number > 0) {
+    console.log("Positive");
+} else if(number < 0){
+    console.log("Negative");
+} else {
+    console.log("Zero");
+}
+
+// Check whether a person is eligible to vote (age 18 or above).
+
+let ages = 20;
+
+if (ages >= 18) {
+    console.log("You are eligible for Vote");
+} else {
+    console.log("You aren't eligible for Vote");
+}
+
+// Check student marks and print Grade A (90+), Grade B (70+), Grade C (50+), or Fail.
+
+let St_Marks = 90;
+
+if (St_Marks >= 90) {
+    console.log("Grade A")
+} else if (St_Marks >= 70){
+    console.log("Grade B");
+} else if (St_Marks >= 50){
+    console.log("Grade C");
+} else {
+    console.log("Fail");
+}
+
+// Check whether a user is NOT logged in.
+
+let isLog = true
+
+if (!isLog){
+    console.log("User is NOT logged in");
+} else {
+    console.log("User is logged in.");
+}
