@@ -48,3 +48,22 @@ A condition allows a program to make decisions based on whether something is tru
 Example from real life:
 - If username is correct → Login successful.
 - Otherwise → Show error message.
+
+# Day 03
+
+1. What is a Loop?
+-> A loop is used to execute a block of code repeatedly while a condition is satisfied.
+
+2. For Loop
+-> The for loop is useful when you know how many times you want to repeat something.
+for (initialization; condition; increment) {
+    Code to execute
+}
+
+3. While Loop
+-> A while loop executes code as long as its condition is true.
+
+Important: i++ bhool gaye toh infinite loop ho sakta hai, kyunki condition continuously true reh sakti hai.
+
+4. Do...While Loop
+-> The do...while loop executes the code at least once, even if the condition is false.
